@@ -1,10 +1,10 @@
-VEYRO – Clothing Website
+ZENVY – Clothing Website
 
 A modern and stylish clothing website created as a frontend development project.
 
 About the Project
 
-VEYRO is a fashion website concept designed to showcase clothing collections through a clean, attractive, and user-friendly interface.
+ZENVY is a fashion website concept designed to showcase clothing collections through a clean, attractive, and user-friendly interface.
 
 Technologies Used
 
